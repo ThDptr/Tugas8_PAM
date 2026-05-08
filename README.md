@@ -1,25 +1,42 @@
-# THD Notes - Tugas 7 PAM
+# Tugas8_PAM
 
-Aplikasi Catatan Modern dengan tema elegan **Hitam, Emas, dan Putih** serta integrasi penyimpanan lokal menggunakan SQLDelight (SQLite) dalam ekosistem Compose Multiplatform.
+## Identitas
 
-## Identitas Mahasiswa
-- **Nama**: Tengku Hafid Diraputra
-- **NIM**: 123140043
-
-## Fitur Utama
-- **Custom Branding**: Aplikasi telah dikustomisasi dengan identitas "THD" (THD Notes).
-- **Desain Elegan**: Tema warna mewah (Black & Gold) yang mendukung Dark Mode dan Light Mode secara dinamis.
-- **Manajemen Catatan**: Membuat, membaca, memperbarui, dan menghapus (CRUD) catatan dengan mudah.
-- **Pencarian Cepat**: Fitur search untuk memfilter catatan berdasarkan judul atau isi.
-- **Pengaturan Lanjutan**: Opsi untuk mengubah tema (System, Light, Dark) dan pengurutan catatan (Berdasarkan update, pembuatan, atau judul).
-- **Penyimpanan Lokal**: Menggunakan database SQLite untuk memastikan data tersimpan secara permanen di perangkat.
-
-## Teknologi yang Digunakan
-- **Compose Multiplatform**: Untuk UI yang deklaratif dan lintas platform.
-- **SQLDelight**: Sebagai *database wrapper* untuk operasi SQLite yang aman secara tipe (*type-safe*).
-- **Material 3**: Menggunakan standar desain Material terbaru dari Google.
-- **Kotlin Coroutines & Flow**: Untuk penanganan operasi asinkron dan reaktivitas data.
-- **Multiplatform Settings**: Untuk menyimpan preferensi pengguna (tema dan sortir).
+- Nama : Tengku Hafid Diraputra
+- NIM  : 123140043
 
 ---
-*Tugas ini dikerjakan sebagai bagian dari mata kuliah Pengembangan Aplikasi Mobile (PAM).*
+## Visual
+### ss
+![Screenshot App](Screenshot_20260509_004930.png)
+### Vidio
+[Klik untuk menonton video](https://drive.google.com/file/d/1EUgyLdlkGCLctjA6zukfgqiq8GVNAHvN/view?usp=sharing)
+---
+## Deskripsi Singkat
+
+Project ini merupakan aplikasi Kotlin Multiplatform dengan implementasi:
+
+- Dependency Injection menggunakan Koin
+- expect/actual pattern
+- Platform Specific Features
+- Device Info
+- Network Status Monitor
+
+---
+
+## Fitur
+
+- Menampilkan informasi device
+- Monitoring koneksi internet
+- Dependency Injection menggunakan Koin
+- Support Android & iOS
+- Architecture clean dan modular
+
+---
+
+## Panduan Menjalankan
+
+### Clone Repository
+
+```bash
+git clone https://github.com/USERNAME/Tugas8_PAM.git
